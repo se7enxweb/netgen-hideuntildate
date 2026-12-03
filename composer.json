@@ -1,7 +1,7 @@
 {
     "name": "netgen/hideuntildate",
     "description": "Simple workflow for scheduling content to be revealed in eZ Publish",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-only",
     "authors": [
         {
@@ -13,6 +13,7 @@
         "ezsystems/ezpublish-legacy-installer": "^2.0.4"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "ezpublish-legacy-extension-name": "hideuntildate"
     }
 }

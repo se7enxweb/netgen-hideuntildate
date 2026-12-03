@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="netgen-hideuntildate">
+    <metadata>
+        <name>netgen-hideuntildate</name>
+        <version>2.0.1</version>
+        <status>approved</status>
+        <copyright>Copyright (C) netgen; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/netgen-hideuntildate</info_url>
+    </metadata>
+</extension>
