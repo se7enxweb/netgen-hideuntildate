@@ -1,6 +1,6 @@
 {
-    "name": "netgen/hideuntildate",
-    "description": "Simple workflow for scheduling content to be revealed in eZ Publish",
+    "name": "se7enxweb/netgen-hideuntildate",
+    "description": "A workflow that schedules Exponential content to be revealed at a set date.",
     "type": "exponential-extension",
     "license": "GPL-2.0-only",
     "authors": [
